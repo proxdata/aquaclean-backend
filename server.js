@@ -6,7 +6,7 @@ const { setupDatabase } = require('./db')
 const app = express()
 
 // Middlewares
-app.use(cors({ origin: 'http://localhost:5173' })) // endereço do frontend
+app.use(cors({ origin: ['http://localhost:5173', 'https://aquaclean-app.netlify.app'] }))
 app.use(express.json())
 
 // Rotas
